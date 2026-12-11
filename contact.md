@@ -9,11 +9,10 @@ permalink: /contact/
     <ul class="icons">
       <li><i class="bi bi-envelope-fill"></i> h.ledoux@tudelft.nl</li>
       <li><i class="bi bi-telephone-fill"></i> +31 15 27 86114</li>
-      <li><i class="bi bi-house-door-fill"></i> <a href="https://hledoux.tudelft.xyz/pubs/">hledoux.tudelft.xyz/pubs/</a></li>
+      <li><i class="bi bi-house-door-fill"></i> <a href="https://hledoux.tudelft.xyz">hledoux.tudelft.xyz</a></li>
       <li><i class="bi bi-github"></i> <a href="https://github.com/hugoledoux">hugoledoux</a></li>
-      <li><i class="bi bi-youtube"></i> <a href="https://www.youtube.com/c/HugoLedouxTUD">hugoledouxtud</a></li>
-      <!-- <li><i class="fa-li bi bi-twitter"></i> <a href="https://twitter.com/hugoledoux">hugoledoux</a></li> -->
       <li><i class="bi bi-mastodon"></i> <a href="https://fosstodon.org/@hugoledoux">hugoledoux</a></li>
+      <li><i class="bi bi-youtube"></i> <a href="https://www.youtube.com/c/HugoLedouxTUD">hugoledouxtud</a></li>
     </ul>
   </div>
   <div class="unit half">
