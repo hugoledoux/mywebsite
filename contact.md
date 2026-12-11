@@ -9,7 +9,7 @@ permalink: /contact/
     <ul class="icons">
       <li><i class="bi bi-envelope-fill"></i> h.ledoux@tudelft.nl</li>
       <li><i class="bi bi-telephone-fill"></i> +31 15 27 86114</li>
-      <li><i class="bi bi-house-door-fill"></i> <a href="https://3d.bk.tudelft.nl/hledoux">3d.bk.tudelft.nl/hledoux</a></li>
+      <li><i class="bi bi-house-door-fill"></i> <a href="https://hledoux.tudelft.xyz/pubs/">hledoux.tudelft.xyz/pubs/</a></li>
       <li><i class="bi bi-github"></i> <a href="https://github.com/hugoledoux">hugoledoux</a></li>
       <li><i class="bi bi-youtube"></i> <a href="https://www.youtube.com/c/HugoLedouxTUD">hugoledouxtud</a></li>
       <!-- <li><i class="fa-li bi bi-twitter"></i> <a href="https://twitter.com/hugoledoux">hugoledoux</a></li> -->
@@ -35,4 +35,3 @@ permalink: /contact/
 <script src="//d19vzq90twjlae.cloudfront.net/leaflet-0.4/leaflet.js"></script> 
 <script src="//cdnjs.cloudflare.com/ajax/libs/proj4js/1.1.0/proj4js-compressed.js"></script>
 <script src="{{ "/assets/js/mymap.js" | prepend: site.baseurl }}"></script>
-

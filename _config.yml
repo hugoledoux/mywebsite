@@ -22,8 +22,6 @@ baseurl:          /hledoux
 
 author:
   name:           'Hugo Ledoux'
-  url:            https://twitter.com/hugoledoux
+  # url:            https://twitter.com/hugoledoux
 
 # paginate:         5
-
-
