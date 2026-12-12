@@ -7,7 +7,7 @@ comments: true
 ---
 
 The Netherlands has recently launched a ["3D map"](http://www.kadaster.nl/web/Nieuws/Nieuwsberichten/Bericht/Ontwikkeling-3Dkaart-van-Nederland-in-volle-gang.htm) covering the whole country in which all buildings, roads, trees, canals are 3D geometries.
-It was constructed by adding the third dimension, obtained from airborne laser-scanners ([AHN](http://www.ahn.nl) was used), to the objects in the 1:10k topographic map (some details [here](http://3dgeoinfo.bk.tudelft.nl/hledoux/pdfs/13_pers.pdf)).
+It was constructed by adding the third dimension, obtained from airborne laser-scanners ([AHN](http://www.ahn.nl) was used), to the objects in the 1:10k topographic map (some details [here](/pdfs/13_pers.pdf)).
 This leads to a massive amount of information: 15M+ objects, billions of elevation points, and billions of triangles.
 
 At this moment, the full dataset can be requested but only the test area is [directly downloadable](https://www.pdok.nl/nl/producten/pdok-downloads/basis-registratie-topografie/top10nl-3d).
@@ -77,15 +77,3 @@ Basically, if you convert to GML or Spatialite instead of Shapefile then the pro
 Since it was driving mad, I wrote a small script to know if the triangles in a shapefile are valid: [aretrianglesvalid.py](https://gist.github.com/hugoledoux/0798ee79fe76a1b0ed8f).
 
 <del>If you solve this problem, please let me know.</del>
-
-
-
-
-
-
-
-
-
-
-
-

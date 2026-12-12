@@ -20,7 +20,7 @@ We have published our methodology in a journal paper in 2012:
 
 > Ken Arroyo Ohori, Hugo Ledoux and Martijn Meijers (2012).
 Validation and automatic repair of planar partitions using a constrained triangulation. 
-*Photogrammetrie, Fernerkundung, Geoinformation* 1(5):613–630. [[PDF]](http://3dgeoinfo.bk.tudelft.nl/hledoux/pdfs/12_pfg.pdf) [[link to paper]](http://dx.doi.org/10.1127/1432-8364/2012/0143)
+*Photogrammetrie, Fernerkundung, Geoinformation* 1(5):613–630. [[PDF]](/pdfs/12_pfg.pdf) [[link to paper]](http://dx.doi.org/10.1127/1432-8364/2012/0143)
 
 
 We noticed in December 2014 that a new paper in the [International Journal of Geographical Information Science (IJGIS)](http://www.tandfonline.com/toc/tgis20/current) was, in our opinion, eerily similar to ours:

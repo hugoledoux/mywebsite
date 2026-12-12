@@ -12,9 +12,9 @@ It is my attempt at improving [ISO19123, the standard for coverages](http://www.
 FieldGML is based on current standards, is flexible, extensible and is also more appropriate than raster structures to model the kind of datasets found in GIS-related applications.
 To know more about FieldGML, you can read either of these documents:
 
-**Representing Continuous Geographical Phenomena with FieldGML**. This is the final report of the project during which it was developed. It contains details about the GML application schema, and there are some examples of files. <a href="/hledoux/pdfs/fieldgml.pdf"><i class="fa fa-file-pdf-o"></i></a>
+**Representing Continuous Geographical Phenomena with FieldGML**. This is the final report of the project during which it was developed. It contains details about the GML application schema, and there are some examples of files. <a href="/pdfs/fieldgml.pdf"><i class="fa fa-file-pdf-o"></i></a>
 
-<p><strong>FieldGML: an alternative representation for fields</strong>. Hugo Ledoux. In Anne Ruas and Christopher M. Gold (eds.), <em>Headway in Spatial Data Handling</em>, Lecture Notes in Geoinformation and Cartography, Springer, 2008, pp. 385&ndash;400.  <a href="/hledoux/pdfs/08_sdh.pdf"><i class="fa fa-file-pdf-o"></i></a> <a href="http://dx.doi.org/10.1007/978-3-540-68566-1_22"><i class="fa fa-bookmark"></i></a> <a href="#bib_08sdh" data-toggle="collapse"><i class="fa fa-toggle-down"></i></a><div id="bib_08sdh" class="collapse"  tabindex="-1"><pre class="bibtex">@incollection{_08sdh,
+<p><strong>FieldGML: an alternative representation for fields</strong>. Hugo Ledoux. In Anne Ruas and Christopher M. Gold (eds.), <em>Headway in Spatial Data Handling</em>, Lecture Notes in Geoinformation and Cartography, Springer, 2008, pp. 385&ndash;400.  <a href="/pdfs/08_sdh.pdf"><i class="fa fa-file-pdf-o"></i></a> <a href="http://dx.doi.org/10.1007/978-3-540-68566-1_22"><i class="fa fa-bookmark"></i></a> <a href="#bib_08sdh" data-toggle="collapse"><i class="fa fa-toggle-down"></i></a><div id="bib_08sdh" class="collapse"  tabindex="-1"><pre class="bibtex">@incollection{_08sdh,
   author = {Ledoux, Hugo},
   title = {FieldGML: An Alternative Representation for Fields},
   booktitle = {Headway in Spatial Data Handling},
